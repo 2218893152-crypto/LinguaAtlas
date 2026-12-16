@@ -2,7 +2,7 @@
 
 LinguaAtlas is an offline desktop workspace for multilingual learning. It includes a catalog of 38 languages and varieties, dictionary and comparison tools, parallel reading, pronunciation, exercises and spaced repetition. User progress is stored locally in SQLite.
 
-这是 LinguaAtlas v1.0.0 的源码发行候选。仓库提供语言目录和 256 条 CC-CEDICT 示例词条。完整词典、语料、音频、字体和 Windows 安装包需单独取得。词典对照、阅读和练习的实际覆盖取决于已安装的内容包。发音取决于本机可用的语音后端。
+这是 LinguaAtlas v1.0.0 的源码发行版。仓库提供语言目录和 256 条 CC-CEDICT 示例词条。完整词典、语料、音频、字体和 Windows 安装包需单独取得。词典对照、阅读和练习的实际覆盖取决于已安装的内容包。发音取决于本机可用的语音后端。
 
 ## Run from source
 
