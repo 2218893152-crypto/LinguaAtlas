@@ -1,0 +1,1 @@
+"""Lingua Atlas desktop workspace."""

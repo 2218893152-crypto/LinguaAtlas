@@ -1,0 +1,288 @@
+# Lingua Atlas selected an unmodified subset of records from the MDBG snapshot.
+# Records are sorted by SHA-256 of the traditional, simplified and pinyin fields.
+# CC-CEDICT
+# Community maintained free Chinese-English dictionary.
+#
+# Published by MDBG
+#
+# License:
+# Creative Commons Attribution-ShareAlike 4.0 International License
+# https://creativecommons.org/licenses/by-sa/4.0/
+#
+# Referenced works:
+# CEDICT - Copyright (C) 1997, 1998 Paul Andrew Denisowski
+#
+# CC-CEDICT can be downloaded from:
+# https://www.mdbg.net/chinese/dictionary?page=cc-cedict
+#
+# Additions and corrections can be sent through:
+# https://cc-cedict.org/editor/editor.php
+#
+# For more information about CC-CEDICT see:
+# https://cc-cedict.org/wiki/
+#
+#! version=1
+#! subversion=0
+#! format=ts
+#! charset=UTF-8
+#! entries=256
+#! publisher=MDBG
+#! license=https://creativecommons.org/licenses/by-sa/4.0/
+#! date=2026-12-09T22:18:37Z
+#! time=1796854717
+過早 过早 [guo4 zao3] /premature; untimely/(dialect) to have breakfast; breakfast/
+元山市 元山市 [Yuan2 shan1 shi4] /Wonsan city in Kangweon province 江原道 of North Korea/
+中西區 中西区 [Zhong1 Xi1 qu1] /Central and Western district of Hong Kong/
+譒 譒 [bo4] /to promulgate/to spread/
+力征 力征 [li4 zheng1] /by force/to conquer by force of arms/power/
+損公肥私 损公肥私 [sun3 gong1 fei2 si1] /to damage the public interest for personal profit (idiom); personal profit at public expense/venal and selfish behavior/
+疸 疸 [da5] /used in 疙疸[ge1 da5]/
+浦 浦 [Pu3] /surname Pu/
+㞎㞎 㞎㞎 [ba3 ba5] /(baby talk) poop/
+海陸空 海陆空 [hai3 lu4 kong4] /sea land air (transport, or military operations)/
+全時工作 全时工作 [quan2 shi2 gong1 zuo4] /(Tw) full-time work/
+喈 喈 [jie1] /harmonious (of music)/
+費話 费话 [fei4 hua4] /to talk at length/to waste one's breath/variant of 廢話|废话[fei4 hua4]/
+波狀 波状 [bo1 zhuang4] /wave-shaped/
+皺起 皱起 [zhou4 qi3] /to purse/to pucker (up)/
+茶胸斑啄木鳥 茶胸斑啄木鸟 [cha2 xiong1 ban1 zhuo2 mu4 niao3] /(bird species of China) fulvous-breasted woodpecker (Dendrocopos macei)/
+誘使 诱使 [you4 shi3] /to lure into/to entrap/to trick into/to entice/to induce/to invite/to tempt/
+澄 澄 [deng4] /(of liquid) to settle/to become clear/
+收藏 收藏 [shou1 cang2] /to collect (works of art, dolls, antiques etc); to put away for safekeeping; (Internet) to bookmark/a collection/
+通達 通达 [tong1 da2] /to understand clearly/to be sensible or reasonable/understanding/
+教唆 教唆 [jiao4 suo1] /to instigate/to incite/to abet/
+窗扇 窗扇 [chuang1 shan4] /window/the opening panel of a window/
+微波爐 微波炉 [wei1 bo1 lu2] /microwave oven/CL:臺|台[tai2]/
+貴港 贵港 [Gui4 gang3] /see 貴港市|贵港市[Gui4 gang3 Shi4]/
+食管癌 食管癌 [shi2 guan3 ai2] /esophageal cancer/
+勢 势 [shi4] /power/influence/potential/momentum/tendency/trend/situation/conditions/outward appearance/sign/gesture/male genitals/
+池 池 [chi2] /pond/reservoir/moat/
+技工 技工 [ji4 gong1] /skilled worker/
+喀喇沁左翼蒙古族自治縣 喀喇沁左翼蒙古族自治县 [Ka1 la3 qin4 Zuo3 yi4 Meng3 gu3 zu2 Zi4 zhi4 xian4] /Harqin Left Mongol autonomous county in Chaoyang 朝陽|朝阳[Chao2 yang2], Liaoning/
+艙外活動 舱外活动 [cang1 wai4 huo2 dong4] /extravehicular activity (outside space vehicle)/EVA/
+逆勢 逆势 [ni4 shi4] /to go against the trend/
+擠軋 挤轧 [ji3 ya4] /to bump and shove/
+概論 概论 [gai4 lun4] /outline/introduction/survey/general discussion/
+路遇 路遇 [lu4 yu4] /to meet (sb) by chance on the way somewhere/to encounter (sth) on the way somewhere/
+合計 合计 [he2 ji4] /to add up the total/to figure what sth amounts to/to consider/
+滲透 渗透 [shen4 tou4] /(lit. and fig.) to permeate/to seep into/(of a product, idea etc) to penetrate (in a population)/(of hostile forces) to infiltrate/(chemistry) osmosis/
+紗線 纱线 [sha1 xian4] /yarn/
+勞動教養 劳动教养 [lao2 dong4 jiao4 yang3] /reeducation through labor/
+千金難買 千金难买 [qian1 jin1 nan2 mai3] /can't be bought for one thousand in gold (idiom)/
+被動免疫 被动免疫 [bei4 dong4 mian3 yi4] /passive immunity/
+摯 挚 [Zhi4] /surname Zhi/
+深遠 深远 [shen1 yuan3] /far-reaching/profound and long-lasting/
+民航 民航 [min2 hang2] /civil aviation/
+不愉快 不愉快 [bu4 yu2 kuai4] /disagreeable/unpleasant/
+上海證券交易所綜合股價指數 上海证券交易所综合股价指数 [Shang4 hai3 Zheng4 quan4 Jiao1 yi4 suo3 Zong1 he2 Gu3 jia4 Zhi3 shu4] /Shanghai Stock Exchange (SSE) Composite Index/
+背叛者 背叛者 [bei4 pan4 zhe3] /traitor/
+瓜州 瓜州 [Gua1 zhou1] /see 瓜州縣|瓜州县[Gua1 zhou1 Xian4]/
+吃膩 吃腻 [chi1 ni4] /to be sick of eating (sth); to be tired of eating (sth)/
+遠 远 [yuan3] /far/distant/remote/(intensifier in a comparison) by far/much (lower etc)/
+長物 长物 [chang2 wu4] /(literary) things other than the bare necessities of life/item of some value/Taiwan pr. [zhang4 wu4]/
+藷 薯 [shu3] /variant of 薯[shu3]/
+牲 牲 [sheng1] /domestic animal/sacrificial animal/
+班吉 班吉 [Ban1 ji2] /Bangui, capital of Central African Republic/
+洪雅族 洪雅族 [Hong2 ya3 zu2] /Hoanya, one of the indigenous peoples of Taiwan/
+車庫 车库 [che1 ku4] /garage/
+沙利度胺 沙利度胺 [sha1 li4 du4 an4] /thalidomide/
+鳳尾魚 凤尾鱼 [feng4 wei3 yu2] /anchovy/
+岊 岊 [jie2] /mountain peak/
+有了 有了 [you3 le5] /I've got a solution!/to have a bun in the oven (abbr. for 有了胎[you3 le5 tai1])/
+兩肋插刀 两肋插刀 [liang3 lei4 cha1 dao1] /(lit.) to take knives in both sides (idiom)/(fig.) to go to any lengths for a friend; to sacrifice oneself out of loyalty/
+嘖嘖 啧啧 [ze2 ze2] /to click one's tongue/
+紫坪鋪大壩 紫坪铺大坝 [Zi3 ping2 pu1 Da4 ba4] /Zipingpu Dam, Sichuan/
+納尼亞傳奇 纳尼亚传奇 [Na4 ni2 ya4 Chuan2 qi2] /The Chronicles of Narnia, children's stories by C.S. Lewis/
+羽球 羽球 [yu3 qiu2] /badminton/shuttlecock/
+竇 窦 [dou4] /(literary) hole; aperture/(anatomy) cavity; sinus/
+蒼翠 苍翠 [cang1 cui4] /verdant/
+對事不對人 对事不对人 [dui4 shi4 bu4 dui4 ren2] /it's nothing personal (idiom)/
+天主教徒 天主教徒 [Tian1 zhu3 jiao4 tu2] /Catholic/follower of Catholicism/
+杯蓋 杯盖 [bei1 gai4] /cup lid; cup cover/
+沒心眼 没心眼 [mei2 xin1 yan3] /outspoken/artless/tactless/
+生日卡 生日卡 [sheng1 ri4 ka3] /birthday card/
+機靈 机灵 [ji1 ling5] /alert; quick-witted; lively/
+如東 如东 [Ru2 dong1] /see 如東縣|如东县[Ru2 dong1 Xian4]/
+行酒令 行酒令 [xing2 jiu3 ling4] /to play a drinking game/
+心理 心理 [xin1 li3] /psychology; mentality/
+先兆 先兆 [xian1 zhao4] /omen/
+說不過去 说不过去 [shuo1 bu5 guo4 qu4] /cannot be justified/inexcusable/
+原點矩 原点矩 [yuan2 dian3 ju3] /(statistics) moment/
+中招 中招 [zhong1 zhao1] /senior high school enrollment/
+攆 撵 [nian3] /to expel/to oust/(dialect) to chase after/to try to catch up with/
+武松 武松 [Wu3 Song1] /Wu Song, a heroic outlaw of Liangshan Marsh in the classic novel Water Margin 水滸傳|水浒传[Shui3 hu3 Zhuan4], whose exploits include killing a tiger with his bare hands/
+引導師 引导师 [yin3 dao3 shi1] /(workshop) facilitator/
+文抄公 文抄公 [wen2 chao1 gong1] /plagiarist/
+狼蛛 狼蛛 [lang2 zhu1] /wolf spider/
+前揭 前揭 [qian2 jie1] /(the item) named above/aforementioned/cited above/op. cit./
+模擬放大器 模拟放大器 [mo2 ni3 fang4 da4 qi4] /analog amplifier/
+全天候 全天候 [quan2 tian1 hou4] /all-weather/24-hour/
+弘圖 弘图 [hong2 tu2] /variant of 宏圖|宏图[hong2 tu2]/
+雞西 鸡西 [Ji1 xi1] /see 雞西市|鸡西市[Ji1 xi1 Shi4]/
+柿餅 柿饼 [shi4 bing3] /dried persimmon/
+巴比Q 巴比Q [ba1 bi3 Q] /(slang) BBQ/
+袖口 袖口 [xiu4 kou3] /cuff/
+滿天飛 满天飞 [man3 tian1 fei1] /to rush around everywhere/always active/
+滾邊 滚边 [gun3 bian1] /(of a dress etc) border, edging/
+企業管理 企业管理 [qi3 ye4 guan3 li3] /business management/
+黑翅雀鵯 黑翅雀鹎 [hei1 chi4 que4 bei1] /(bird species of China) common iora (Aegithina tiphia)/
+降龍伏虎 降龙伏虎 [xiang2 long2 fu2 hu3] /to vanquish dragons and tigers (idiom)/
+輸家 输家 [shu1 jia1] /loser (as opposed to winner 贏家|赢家[ying2 jia1])/
+俗人 俗人 [su2 ren2] /common people/laity (i.e. not priests)/
+屢試不爽 屡试不爽 [lu:3 shi4 bu4 shuang3] /well-tried/time-tested/
+寸口 寸口 [cun4 kou3] /location on wrist over the radial artery where pulse is taken in TCM/
+百辭莫辯 百辞莫辩 [bai3 ci2 mo4 bian4] /see 百口莫辯|百口莫辩[bai3 kou3 mo4 bian4]/
+垮 垮 [kua3] /to collapse (lit. or fig.)/
+達賴 达赖 [Da2 lai4] /the Dalai Lama/abbr. of 達賴喇嘛|达赖喇嘛[Da2 lai4 La3 ma5]/
+陵園 陵园 [ling2 yuan2] /cemetery/mausoleum park/
+自愈 自愈 [zi4 yu4] /to heal oneself; to repair itself/self-healing/
+傷殘 伤残 [shang1 can2] /disabled/maimed/crippled/(of objects) damaged/
+信賴 信赖 [xin4 lai4] /to trust/to have confidence in/to have faith in/to rely on/
+白頂溪鴝 白顶溪鸲 [bai2 ding3 xi1 qu2] /(bird species of China) white-capped redstart (Phoenicurus leucocephalus)/
+損益表 损益表 [sun3 yi4 biao3] /income statement (US)/profit and loss account (UK)/
+斷定 断定 [duan4 ding4] /to conclude/to determine/to come to a judgment/
+慎 慎 [shen4] /careful/cautious/
+豐鎮市 丰镇市 [Feng1 zhen4 Shi4] /Fengzhen, a county-level city in Ulanqab City 烏蘭察布市|乌兰察布市[Wu1 lan2 cha2 bu4 Shi4], Inner Mongolia/
+車前 车前 [che1 qian2] /Chinese plantain (Plantago asiatica), perennial herb used in TCM/
+鑑 鉴 [jian4] /bronze mirror (used in ancient times)/to reflect/to mirror/sth that serves as a warning or a lesson/to examine/to scrutinize/
+笑臉兒 笑脸儿 [xiao4 lian3 r5] /erhua variant of 笑臉|笑脸[xiao4 lian3]/
+哦 哦 [o2] /oh (interjection indicating doubt or surprise)/
+加特林機槍 加特林机枪 [Jia1 te4 lin2 ji1 qiang1] /Gatling gun/
+股動脈 股动脉 [gu3 dong4 mai4] /femoral artery/
+划拉 划拉 [hua2 la5] /to sweep/to brush away/
+河洛人 河洛人 [He2 luo4 ren2] /Hoklo people, southern Chinese people of Taiwan/
+三重奏 三重奏 [san1 chong2 zou4] /trio (musical ensemble)/
+手洗 手洗 [shou3 xi3] /to hand-wash/
+鬣狗 鬣狗 [lie4 gou3] /hyena/
+禽龍 禽龙 [qin2 long2] /iguanodon/
+栝 栝 [gua1] /Juniperus chinensis/measuring-frame/
+壽桃包 寿桃包 [shou4 tao2 bao1] /longevity peach bun/birthday peach bun/
+和稀泥 和稀泥 [huo4 xi1 ni2] /to try to smooth things over/to paper over the issues/to gloss things over/
+梯次 梯次 [ti1 ci4] /echelon; tier; batch (in a sequence)/in succession; tier by tier; in batches (according to a set order)/
+濫竽 滥竽 [lan4 yu2] /indiscriminately included in company (without any qualification)/see 濫竽充數|滥竽充数[lan4 yu2 chong1 shu4]/
+稍縱即逝 稍纵即逝 [shao1 zong4 ji2 shi4] /transient/fleeting/
+盆景 盆景 [pen2 jing3] /bonsai/landscape in a pot/
+盡情 尽情 [jin4 qing2] /as much as one likes/
+荷 荷 [he4] /to carry on one's shoulder or back/burden/responsibility/
+宗主國 宗主国 [zong1 zhu3 guo2] /suzerain state/mother country (of a colony)/
+卑辭厚禮 卑辞厚礼 [bei1 ci2 hou4 li3] /humble expression for generous gift/
+亡羊補牢 亡羊补牢 [wang2 yang2 bu3 lao2] /lit. to mend the pen after sheep are lost (idiom)/fig. to act belatedly/better late than never/to lock the stable door after the horse has bolted/
+追蹤調查 追踪调查 [zhui1 zong1 diao4 cha2] /follow-up study/investigative follow-up/
+撒手鐧 撒手锏 [sa1 shou3 jian3] /(fig.) trump card/
+檮 梼 [tao2] /dunce/blockhead/
+坲 坲 [fo2] /(of dust) to rise in the air/
+疏理 疏理 [shu1 li3] /to clarify (disparate material into a coherent narrative)/to marshal an argument/
+鄂爾多斯 鄂尔多斯 [E4 er3 duo1 si1] /see 鄂爾多斯市|鄂尔多斯市[E4 er3 duo1 si1 Shi4]/
+一字不漏 一字不漏 [yi1 zi4 bu4 lou4] /without missing a word/
+詞根語 词根语 [ci2 gen1 yu3] /(linguistics) analytic language/
+哈薩克人 哈萨克人 [Ha1 sa4 ke4 ren2] /Kazakh person/Kazakh people/
+自養 自养 [zi4 yang3] /self-sustaining/economically independent (of state aid, foreign subsidy etc)/
+甲狀腺素 甲状腺素 [jia3 zhuang4 xian4 su4] /thyroid hormone/thyroxine (used to treat underactive thyroid)/
+過氧化 过氧化 [guo4 yang3 hua4] /peroxide/
+號誌 号志 [hao4 zhi4] /signal/sign (traffic control etc)/
+蹲大牢 蹲大牢 [dun1 da4 lao2] /to be behind bars/
+佞 佞 [ning4] /to flatter/flattery/
+隱婚 隐婚 [yin3 hun1] /to be married but keep it secret from family, colleagues or the general public/
+扭送 扭送 [niu3 song4] /to seize and hand sb over to the authorities/
+島民 岛民 [dao3 min2] /islander/
+禁見 禁见 [jin4 jian4] /to deny a detainee visitation privileges/
+本本分分 本本分分 [ben3 ben3 fen4 fen4] /decorous/respectable/
+海口 海口 [hai3 kou3] /estuary/coastal inlet/river mouth/seaport/see also 誇海口|夸海口[kua1 hai3 kou3]/
+尖扎縣 尖扎县 [Jian1 zha1 Xian4] /Jainca, a county in Huangnan Tibetan Autonomous Prefecture 黃南藏族自治州|黄南藏族自治州[Huang2 nan2 Zang4 zu2 Zi4 zhi4 zhou1], Qinghai/
+國家醫療服務體系 国家医疗服务体系 [Guo2 jia1 Yi1 liao2 Fu2 wu4 Ti3 xi4] /National Health Service (UK)/
+紋縷 纹缕 [wen2 lu:3] /veined pattern/wrinkles/vein lines (in marble or fingerprint)/grain (in wood etc)/
+阿姨 阿姨 [a1 yi2] /maternal aunt/term of address for a woman of one's mother's generation/childcare worker; nanny/domestic worker/
+仰人鼻息 仰人鼻息 [yang3 ren2 bi2 xi1] /to rely on others for the air one breathes (idiom); to depend on sb's whim for one's living/
+撤訴 撤诉 [che4 su4] /to drop a lawsuit/
+模稜兩可 模棱两可 [mo2 leng2 liang3 ke3] /equivocal/ambiguous/
+立 立 [Li4] /surname Li/
+管家婆 管家婆 [guan3 jia1 po2] /housewife (jocular)/female housekeeper of a higher rank (old)/busybody/
+葉集區 叶集区 [Ye4 ji2 Qu1] /Yeji, a district of Lu'an City 六安市[Lu4 an1 Shi4], Anhui/
+卡斯蒂利亞語 卡斯蒂利亚语 [Ka3 si1 di4 li4 ya4 yu3] /Castilian Spanish/
+匍匐前進 匍匐前进 [pu2 fu2 qian2 jin4] /to crawl forward/
+斑尾林鴿 斑尾林鸽 [ban1 wei3 lin2 ge1] /(bird species of China) common wood pigeon (Columba palumbus)/
+有手有腳 有手有脚 [you3 shou3 you3 jiao3] /lit. have hands have feet/to be able bodied (idiom)/to have the ability to work/
+騍馬 骒马 [ke4 ma3] /mare/
+擺滿 摆满 [bai3 man3] /to spread over an area/
+腹哀 腹哀 [fu4 ai1] /Abdominal Lament/acupuncture point SP 16/
+公倍式 公倍式 [gong1 bei4 shi4] /common multiple expression/
+眉心 眉心 [mei2 xin1] /(the space) between the eyebrows/
+國家社會主義 国家社会主义 [guo2 jia1 she4 hui4 zhu3 yi4] /national socialism/Nazism/
+揀起 拣起 [jian3 qi3] /to pick up/
+鞭撻 鞭挞 [bian1 ta4] /to lash; (fig.) to castigate/
+聯邦快遞 联邦快递 [Lian2 bang1 Kuai4 di4] /FedEx/
+寶葫蘆的秘密 宝葫芦的秘密 [Bao3 hu2 lu5 de5 Mi4 mi4] /Secret of the Magic Gourd (1958), prize-winning children's fairy tale by Zhang Tianyi 張天翼|张天翼[Zhang1 Tian1 yi4]/
+晫 晫 [zhuo2] /(literary) splendorous/
+日本黑道 日本黑道 [Ri4 ben3 Hei1 dao4] /Yakuza (Japanese mafia)/
+市兩 市两 [shi4 liang3] /Chinese unit of weight equivalent to 50 grams/
+採取 采取 [cai3 qu3] /to adopt or carry out (measures, policies, course of action)/to take/
+明德 明德 [ming2 de2] /highest virtue/illustrious virtue/
+氣閘 气闸 [qi4 zha2] /pneumatic brake/airlock/
+清冊 清册 [qing1 ce4] /detailed list/inventory/
+胞姐 胞姐 [bao1 jie3] /elder sister born to the same parents/
+防禦 防御 [fang2 yu4] /defense/to defend/
+延長 延长 [Yan2 chang2] /see 延長縣|延长县[Yan2 chang2 Xian4]/
+胞弟 胞弟 [bao1 di4] /younger brother born to the same parents/
+紡織 纺织 [fang3 zhi1] /spinning and weaving/
+優生 优生 [you1 sheng1] /outstanding student/to give birth to healthy babies (typically involving prenatal screening and the abortion of offspring with a severe abnormality)/to enhance the genetic quality of a population; eugenics/
+發慌 发慌 [fa1 huang1] /to become agitated/to feel nervous/
+錯位 错位 [cuo4 wei4] /to be wrongly positioned; to be dislocated; to be misplaced/(medicine) to be in malposition/(fig.) erroneous; eccentric/
+光影效 光影效 [guang1 ying3 xiao4] /lighting effect/
+幃幕 帏幕 [wei2 mu4] /screen/backdrop/
+金額 金额 [jin1 e2] /sum of money; amount of money/
+針鋒相對 针锋相对 [zhen1 feng1 xiang1 dui4] /to oppose each other with equal harshness (idiom); tit for tat/measure for measure/
+噩夢 噩梦 [e4 meng4] /nightmare/
+平塘縣 平塘县 [Ping2 tang2 Xian4] /Pingtang, a county in Qiannan Buyei and Miao Autonomous Prefecture 黔南布依族苗族自治州[Qian2 nan2 Bu4 yi1 zu2 Miao2 zu2 Zi4 zhi4 zhou1], Guizhou/
+抓馬 抓马 [zhua1 ma3] /(coll.) (loanword) drama; dramatic; exaggerated/
+改悔 改悔 [gai3 hui3] /to mend one's ways/
+伊通縣 伊通县 [Yi1 tong1 Xian4] /see 伊通滿族自治縣|伊通满族自治县[Yi1 tong1 Man3 zu2 Zi4 zhi4 xian4]/
+德宏傣族景頗族自治州 德宏傣族景颇族自治州 [De2 hong2 Dai3 zu2 Jing3 po1 zu2 Zi4 zhi4 zhou1] /Dehong Dai and Jingpo Autonomous Prefecture, in Yunnan Province 雲南省|云南省[Yun2 nan2 Sheng3]/
+封底裡 封底里 [feng1 di3 li3] /inside back cover/
+合頁 合页 [he2 ye4] /hinge/
+癲癇發作 癫痫发作 [dian1 xian2 fa1 zuo4] /epileptic seizure/
+佔優勢 占优势 [zhan4 you1 shi4] /to predominate/to occupy a dominant position/
+烹茶 烹茶 [peng1 cha2] /to brew tea/
+死穴 死穴 [si3 xue2] /lethal point (acupuncture)/vulnerable spot/Achilles' heel/
+私產 私产 [si1 chan3] /private property/
+用度 用度 [yong4 du4] /expense/
+鵲鴝 鹊鸲 [que4 qu2] /(bird species of China) oriental magpie-robin (Copsychus saularis)/
+悲哽 悲哽 [bei1 geng3] /to choke with grief/
+隨信 随信 [sui2 xin4] /attached with the letter/
+萬人敵 万人敌 [wan4 ren2 di2] /a match for ten thousand enemies/
+表弟 表弟 [biao3 di4] /younger male cousin through a female relative/
+瓤 瓤 [rang2] /pulp (of fruit)/sth inside a covering/bad/weak/
+睨 睨 [ni4] /to look askance at/
+留得青山在，不怕沒柴燒 留得青山在，不怕没柴烧 [liu2 de5 qing1 shan1 zai4 , bu4 pa4 mei2 chai2 shao1] /While the green hills last, there'll be wood to burn (idiom). Where there's life there's hope./
+鐵馬 铁马 [tie3 ma3] /armored horse/cavalry/metal chimes hanging from eaves/steel barricade/(Tw) bike/
+安圖縣 安图县 [An1 tu2 Xian4] /Antu, a county in Yanbian Korean Autonomous Prefecture 延邊朝鮮族自治州|延边朝鲜族自治州[Yan2 bian1 Chao2 xian3 zu2 Zi4 zhi4 zhou1], Jilin/
+玨 珏 [jue2] /gems mounted together/
+贓 赃 [zang1] /stolen goods; loot; spoils/
+大久保利通 大久保利通 [Da4 jiu3 bao3 Li4 tong1] /Oukubo Toshimichi (1830-1878), Japanese politician/
+鎮靜 镇静 [zhen4 jing4] /calm/cool/
+欺壓 欺压 [qi1 ya1] /to bully/to push around/
+記仇 记仇 [ji4 chou2] /to hold a grudge/
+洩私憤 泄私愤 [xie4 si1 fen4] /to vent personal spite/to act out of malice (esp. of crime)/
+病病歪歪 病病歪歪 [bing4 bing5 wai1 wai1] /sick and weak/feeble and listless/
+歸於 归于 [gui1 yu2] /to belong to/affiliated to/to result in sth/to incline towards/
+潲 潲 [shao4] /driving rain/to sprinkle/
+科舉 科举 [ke1 ju3] /imperial examination/
+班草 班草 [ban1 cao3] /the most handsome boy in the class/
+金伯利岩 金伯利岩 [jin1 bo2 li4 yan2] /Kimberlite (geology)/
+池鷺 池鹭 [chi2 lu4] /(bird species of China) Chinese pond heron (Ardeola bacchus)/
+廉俸 廉俸 [lian2 feng4] /extra allowances paid to government officials in the Qing dynasty/
+自娛 自娱 [zi4 yu2] /to amuse oneself/
+灌腸 灌肠 [guan4 chang2] /enema/to give an enema/
+幻肢 幻肢 [huan4 zhi1] /(medicine) phantom limb/
+封神榜 封神榜 [Feng1 shen2 Bang3] /Investiture of the Gods, major Ming dynasty vernacular novel of mythology and fantasy, very loosely based on King Wu of Zhou's 周武王[Zhou1 Wu3 wang2] overthrow of the Shang, subsequent material for opera, film, TV series, computer games etc/
+蛋包飯 蛋包饭 [dan4 bao1 fan4] /omurice, Japanese dish consisting of an omelet wrapped around fried rice and often topped with ketchup/
+麥克米蘭 麦克米兰 [Mai4 ke4 mi3 lan2] /McMillan or MacMillan (name)/Harold Macmillan (1894-1986), UK conservative politician, prime minister 1957-1963/
+盤貨 盘货 [pan2 huo4] /to take stock/to make an inventory/
+棲霞 栖霞 [Qi1 xia2] /see 棲霞市|栖霞市[Qi1 xia2 Shi4]/see 棲霞區|栖霞区[Qi1 xia2 Qu1]/
+採製 采制 [cai3 zhi4] /to gather and process (herbs etc)/(of a reporter) to gather material and put together (a recorded news item)/
+副書記 副书记 [fu4 shu1 ji5] /deputy secretary/
+掮客 掮客 [qian2 ke4] /broker/agent/
+女人家 女人家 [nu:3 ren2 jia5] /women (in general)/
+龐氏騙局 庞氏骗局 [Pang2 shi4 pian4 ju2] /Ponzi scheme/
+養護 养护 [yang3 hu4] /to maintain/to conserve/curing (concrete etc)/
+螺旋千斤頂 螺旋千斤顶 [luo2 xuan2 qian1 jin1 ding3] /screw jack/
+悵然 怅然 [chang4 ran2] /disappointed and frustrated/

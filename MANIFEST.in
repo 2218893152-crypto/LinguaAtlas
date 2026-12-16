@@ -1,0 +1,5 @@
+include TESTS.md CONTRIBUTING.md SECURITY.md THIRD_PARTY.md
+recursive-include docs/evidence *.json *.txt
+recursive-include scripts *.py
+recursive-include tests *.py *.json
+recursive-include licenses *.txt

@@ -1,0 +1,116 @@
+{
+  "artifacts": {
+    "L1410619": {
+      "bytes": 4780,
+      "file": "wd-L1410619.json",
+      "sha256": "169dba3755a38d05c0fda75b63504213b6abcba09211967adab72a944f59478e",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L1410619.json",
+      "version": "2356987809"
+    },
+    "L15448": {
+      "bytes": 10350,
+      "file": "wd-L15448.json",
+      "sha256": "278af216a18f4acc9f3aff412dd1225cce951adfc4a9232de72cfc33fd6accc6",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L15448.json",
+      "version": "2504773131"
+    },
+    "L184988": {
+      "bytes": 2774,
+      "file": "wd-L184988.json",
+      "sha256": "048066061a88a5e5252c54ebe737033202000daa57549be82cce4a03612d6ee9",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L184988.json",
+      "version": "2306019365"
+    },
+    "L3354": {
+      "bytes": 10119,
+      "file": "wd-L3354.json",
+      "sha256": "b4ccdd0d812edf2b4d467df5582f4c3102bdf189525931809fa72a058541f938",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L3354.json",
+      "version": "2507034969"
+    },
+    "L34791": {
+      "bytes": 16750,
+      "file": "wd-L34791.json",
+      "sha256": "b45f29500ab1efb0f9782ab13f540a9d398d06a450772f06e2973f52d17f4456",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L34791.json",
+      "version": "2339500927"
+    },
+    "L34798": {
+      "bytes": 8047,
+      "file": "wd-L34798.json",
+      "sha256": "5f7254a7de5ca4c8d8a794fdc0303cf630d0d1fc381d790dd816c83f8d651016",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L34798.json",
+      "version": "2567508665"
+    },
+    "cedict": {
+      "bytes": 3990591,
+      "file": "cc-cedict-2026-12-09.txt.gz",
+      "sha256": "9d0a4298c2fb70f2a6b2dcbfa5f9389628be79c42282f9e8511fc4201577b477",
+      "url": "https://www.mdbg.net/chinese/export/cedict/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+      "version": "2026-12-09T22:18:37Z"
+    },
+    "omw-arb": {
+      "bytes": 660300,
+      "file": "omw-arb-2.0.tar.xz",
+      "sha256": "42003c0ce139219bfd0fff49bbad5a65fed74aeae01f67006c35cddecac791b0",
+      "url": "https://github.com/omwn/omw-data/releases/download/v2.0/omw-arb-2.0.tar.xz",
+      "version": "2.0"
+    },
+    "omw-en": {
+      "bytes": 11288332,
+      "file": "omw-en-2.0.tar.xz",
+      "sha256": "0e09dfb7f096bc3f10b9de68ffecf13839fa22ae46fd9b227cec890d204ca1dc",
+      "url": "https://github.com/omwn/omw-data/releases/download/v2.0/omw-en-2.0.tar.xz",
+      "version": "2.0"
+    },
+    "omw-ja": {
+      "bytes": 6168832,
+      "file": "omw-ja-2.0.tar.xz",
+      "sha256": "dd9d1ee444d5877298083706f011fde4159f3e10cfe48b95f1c334a2a385af44",
+      "url": "https://github.com/omwn/omw-data/releases/download/v2.0/omw-ja-2.0.tar.xz",
+      "version": "2.0"
+    },
+    "tatoeba-cmn": {
+      "bytes": 1729016,
+      "file": "tatoeba-cmn.bz2",
+      "sha256": "290d80dda604c8b507bdec9a9cf7ad0c2f29ea423e424d92de41c22f3aefbf07",
+      "url": "https://downloads.tatoeba.org/exports/per_language/cmn/cmn_sentences_detailed.tsv.bz2",
+      "version": "sha256:290d80dda604c8b5"
+    },
+    "tatoeba-fra": {
+      "bytes": 14951008,
+      "file": "tatoeba-fra.bz2",
+      "sha256": "5feec1f445965a78ffd658502c104f81d1909a5fc98e7b41d9dab8e29742d59a",
+      "url": "https://downloads.tatoeba.org/exports/per_language/fra/fra_sentences_detailed.tsv.bz2",
+      "version": "sha256:5feec1f445965a78"
+    },
+    "tatoeba-jpn": {
+      "bytes": 4464182,
+      "file": "tatoeba-jpn.bz2",
+      "sha256": "cbf85d24159df371df975566771411425f84403b105bc38cc9be0f871a1aeb15",
+      "url": "https://downloads.tatoeba.org/exports/per_language/jpn/jpn_sentences_detailed.tsv.bz2",
+      "version": "sha256:cbf85d24159df371"
+    },
+    "tatoeba-links": {
+      "bytes": 151097029,
+      "file": "tatoeba-links.tar.bz2",
+      "sha256": "255e8287edfe15b2157588798bdbfaeae43e49dce9cca7ea7c1db712acf49be0",
+      "url": "https://downloads.tatoeba.org/exports/links.tar.bz2",
+      "version": "2026-12-05T06:15:17Z"
+    },
+    "wordfreq": {
+      "bytes": 56834549,
+      "file": "wordfreq.whl",
+      "sha256": "4b1c6ecffc6198be3396d5cf871c4423ca71c907c231348d352dd54d62b97473",
+      "url": "https://files.pythonhosted.org/packages/24/61/62835c475d69872d30689f284497853fe33fe1d6dd18f57346d13305861d/wordfreq-3.1.1-py3-none-any.whl",
+      "version": "3.1.1"
+    },
+    "wordfreq-notice": {
+      "bytes": 2891,
+      "file": "wordfreq-notice.md",
+      "sha256": "d9b104dafe63886af55e7cea7484824e32e12d4e1f57f319923dd643b36d6b15",
+      "url": "https://raw.githubusercontent.com/rspeer/wordfreq/master/NOTICE.md",
+      "version": "NOTICE"
+    }
+  }
+}

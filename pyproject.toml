@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lingua-atlas"
+version = "1.0.0"
+description = "Offline multilingual desktop learning workspace"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "LICENSE_SCOPE.md", "THIRD_PARTY.md", "licenses/*.txt"]
+requires-python = ">=3.11,<3.15"
+dependencies = ["PySide6-Essentials==6.10.2", "PySide6-Addons==6.10.2"]
+
+[project.optional-dependencies]
+build = ["build==1.4.0", "PyInstaller==6.19.0"]
+data = ["msgpack==1.1.2"]
+
+[project.gui-scripts]
+lingua-atlas = "lingua_atlas.gui:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["lingua_atlas*"]
+
+[tool.setuptools.package-data]
+lingua_atlas = ["data/*.tsv", "data/migrations/*.sql"]

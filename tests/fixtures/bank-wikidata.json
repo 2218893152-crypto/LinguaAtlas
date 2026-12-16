@@ -1,0 +1,47 @@
+[
+  {
+    "lexeme": "L3354",
+    "revision": 2507034969,
+    "language": "en",
+    "lemma": "bank",
+    "senses": [
+      {
+        "id": "L3354-S1",
+        "gloss": "financial institution",
+        "translations": [
+          "L34791-S1",
+          "L15448-S1",
+          "L184988-S1",
+          "L34798-S1"
+        ]
+      },
+      {
+        "id": "L3354-S2",
+        "gloss": "dry ground next to a river",
+        "translations": []
+      },
+      {
+        "id": "L3354-S3",
+        "gloss": "shallow ocean area",
+        "translations": []
+      }
+    ]
+  },
+  {
+    "lexeme": "L15448",
+    "revision": 2504773131,
+    "language": "fr",
+    "lemma": "banque",
+    "senses": [
+      {
+        "id": "L15448-S1",
+        "gloss": "institution financière",
+        "translations": [
+          "L34791-S1",
+          "L3354-S1",
+          "L34798-S1"
+        ]
+      }
+    ]
+  }
+]

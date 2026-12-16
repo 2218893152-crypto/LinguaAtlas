@@ -1,0 +1,10 @@
+{
+  "upstream_url": "https://www.mdbg.net/chinese/export/cedict/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+  "upstream_date": "2026-12-09T22:18:37Z",
+  "upstream_sha256": "9d0a4298c2fb70f2a6b2dcbfa5f9389628be79c42282f9e8511fc4201577b477",
+  "upstream_entries": 125568,
+  "upstream_bytes": 3990591,
+  "sample_entries": 256,
+  "sample_sha256": "2b5fa7931a0c3422bd399ff82c2b620c7ba3f924af8c1e92c3c9d28d3c9e1169",
+  "attribution": "CC-CEDICT contributors, published by MDBG; based on CEDICT © 1997, 1998 Paul Andrew Denisowski. CC BY-SA 4.0. Lingua Atlas selected a subset from the original snapshot and parsed it into SQLite."
+}

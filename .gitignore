@@ -1,0 +1,14 @@
+/.venv/
+/.lingua-atlas-git/
+/.cache/
+/.local/
+/build/
+/dist/
+/logs/
+/windows-prerequisites/
+/*.spec
+*.egg-info/
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.sqlite3-*

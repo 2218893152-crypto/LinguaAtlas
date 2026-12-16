@@ -1,0 +1,38 @@
+cmn	cmn	普通话	普通话	core	汉语官话中的标准语。简体和繁体标明书写系统。	cmn-Hans-CN,Hans,中国大陆简体,CN;cmn-Hant-TW,Hant,台湾正体,TW;cmn-Latn-x-pinyin,Latn,汉语拼音
+en	eng	英语	English	core		en-GB,Latn,英式英语,GB;en-US,Latn,美式英语,US
+ja	jpn	日语	日本語	core		ja-Jpan,Jpan,日语
+ko	kor	韩语	한국어	core		ko-Kore,Kore,韩语
+fr	fra	法语	Français	core		fr-Latn,Latn,法语
+de	deu	德语	Deutsch	core		de-Latn,Latn,德语
+es	spa	西班牙语	Español	core		es-Latn,Latn,西班牙语
+pt	por	葡萄牙语	Português	core		pt-PT,Latn,欧洲葡萄牙语,PT;pt-BR,Latn,巴西葡萄牙语,BR
+it	ita	意大利语	Italiano	core		it-Latn,Latn,意大利语
+ru	rus	俄语	Русский	core		ru-Cyrl,Cyrl,俄语
+yue	yue	粤语	粵語	core	粤语口语及其书写独立标注。标准书面中文材料按实际语言分别标注。	yue-Hant-HK,Hant,香港粤语,HK;yue-Hans-CN,Hans,中国大陆粤语简体,CN
+nan	nan	闽南语	閩南語	core	记录各地表达和书写差异，来源粒度不足时保留闽南语总标签。	nan-Hant-TW,Hant,台湾闽南语汉字,TW;nan-Latn-TW,Latn,台湾闽南语罗马字,TW;nan-Hans-CN-x-quanzhou,Hans,泉州闽南语,CN;nan-Hans-CN-x-zhang-zhou,Hans,漳州闽南语,CN;nan-Hans-CN-x-xiamen,Hans,厦门闽南语,CN
+arb	arb	现代标准阿拉伯语	العربية الفصحى المعاصرة	core	书面和正式语境使用的现代标准语。地区口语独立建档。	arb-Arab,Arab,现代标准阿拉伯语
+hi	hin	印地语	हिन्दी	extended		hi-Deva,Deva,印地语
+bn	ben	孟加拉语	বাংলা	extended		bn-Beng,Beng,孟加拉语
+ur	urd	乌尔都语	اردو	extended		ur-Arab,Arab,乌尔都语
+id	ind	印度尼西亚语	Bahasa Indonesia	extended		id-Latn,Latn,印度尼西亚语
+vi	vie	越南语	Tiếng Việt	extended		vi-Latn,Latn,现代越南语,,现代
+th	tha	泰语	ไทย	extended		th-Thai,Thai,泰语
+tr	tur	土耳其语	Türkçe	extended		tr-Latn,Latn,现代土耳其语,,现代
+fa	fas	波斯语	فارسی	extended	目录使用波斯语总标签，另存伊朗西部波斯语标识。	fa-Arab,Arab,波斯语;pes-Arab-IR,Arab,伊朗西部波斯语,IR
+pa	pan	旁遮普语	ਪੰਜਾਬੀ / پنجابی	extended	同一产品目录下分别记录东部和西部来源标签。	pa-Guru-IN,Guru,东部旁遮普语,IN;pnb-Arab-PK,Arab,西部旁遮普语,PK
+ta	tam	泰米尔语	தமிழ்	extended		ta-Taml,Taml,泰米尔语
+te	tel	泰卢固语	తెలుగు	extended		te-Telu,Telu,泰卢固语
+mr	mar	马拉地语	मराठी	extended		mr-Deva,Deva,马拉地语
+sw	swa	斯瓦希里语	Kiswahili	extended		sw-Latn,Latn,斯瓦希里语
+fil	fil	菲律宾语／他加禄语	Filipino / Tagalog	extended	产品共用目录项，菲律宾语和他加禄语的来源标签分别保存。	fil-Latn-PH,Latn,菲律宾语,PH;tl-Latn-PH,Latn,他加禄语,PH
+ha	hau	豪萨语	Hausa	extended		ha-Latn,Latn,博科文字;ha-Arab,Arab,阿贾米文字
+am	amh	阿姆哈拉语	አማርኛ	extended		am-Ethi,Ethi,阿姆哈拉语
+wuu	wuu	吴语	吳語	extended		wuu-Hans-CN,Hans,吴语简体,CN;wuu-Hans-CN-x-shanghai,Hans,上海吴语,CN
+arz	arz	埃及阿拉伯语	عربي مصري	extended	埃及口语独立于现代标准语建档。	arz-Arab-EG,Arab,埃及阿拉伯语,EG
+pcm	pcm	尼日利亚皮钦语	Naijá	extended		pcm-Latn-NG,Latn,尼日利亚皮钦语,NG
+ms	msa	马来语	Bahasa Melayu	extended		ms-Latn,Latn,罗马字;ms-Arab,Arab,爪夷文
+nl	nld	荷兰语	Nederlands	extended		nl-Latn,Latn,荷兰语
+la	lat	拉丁语	Latina	classical	分别记录古典与教会传统。	la-Latn-x-classic,Latn,古典拉丁语,,古典;la-Latn-x-church,Latn,教会拉丁语,,教会传统
+grc	grc	古希腊语	Ἑλληνική	classical	现代希腊语将以独立语言包扩充。	grc-Grek,Grek,古希腊语,,古代
+lzh	lzh	文言文	文言	classical	古典书面语，字形依来源版本标明。	lzh-Hant,Hant,繁体文言文,,古典;lzh-Hans,Hans,简体文言文,,古典
+eo	epo	世界语	Esperanto	classical		eo-Latn,Latn,世界语

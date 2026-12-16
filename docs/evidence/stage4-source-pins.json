@@ -1,0 +1,364 @@
+{
+  "artifacts": {
+    "Blocks.txt": {
+      "file": "Blocks.txt",
+      "url": "https://www.unicode.org/Public/16.0.0/ucd/Blocks.txt",
+      "bytes": 11397,
+      "sha256": "f3907b395d410f1b97342292ca6bc83dd12eb4b205f2a0c48efdef99e517d7b0"
+    },
+    "Scripts.txt": {
+      "file": "Scripts.txt",
+      "url": "https://www.unicode.org/Public/16.0.0/ucd/Scripts.txt",
+      "bytes": 189588,
+      "sha256": "9e88f0a677df47311106340be8ede2ecdacd9c1c931831218d2be6d5508e0039"
+    },
+    "UnicodeData.txt": {
+      "file": "UnicodeData.txt",
+      "url": "https://www.unicode.org/Public/16.0.0/ucd/UnicodeData.txt",
+      "bytes": 2175362,
+      "sha256": "ff58e5823bd095166564a006e47d111130813dcf8bf234ef79fa51a870edb48f"
+    },
+    "glottolog-languages.csv": {
+      "file": "glottolog-languages.csv",
+      "url": "https://raw.githubusercontent.com/glottolog/glottolog-cldf/v5.2/cldf/languages.csv",
+      "bytes": 2462443,
+      "sha256": "c3007b0650e3fdb792d2f0ac5c3ac6f5e8d807a3608096f07ae34cfb0c4c9664"
+    },
+    "grambank-codes.csv": {
+      "file": "grambank-codes.csv",
+      "url": "https://raw.githubusercontent.com/grambank/grambank/v1.0.3/cldf/codes.csv",
+      "bytes": 9404,
+      "sha256": "cdcf17f53d56c6b58d52a76cb82c77fe6fd919abb3b9ac836c80f97c537f3263"
+    },
+    "grambank-languages.csv": {
+      "file": "grambank-languages.csv",
+      "url": "https://raw.githubusercontent.com/grambank/grambank/v1.0.3/cldf/languages.csv",
+      "bytes": 403607,
+      "sha256": "25042195d5fb84806fba3877fd47ad47b4946c84e32a822adcf5bb4832a5b416"
+    },
+    "grambank-license": {
+      "file": "grambank-license",
+      "url": "https://raw.githubusercontent.com/grambank/grambank/v1.0.3/LICENSE",
+      "bytes": 18652,
+      "sha256": "945fbcb37deca05bccd7c3ca0e261679f1f5373515504fdbad68f6f3cf6f49b9"
+    },
+    "grambank-parameters.csv": {
+      "file": "grambank-parameters.csv",
+      "url": "https://raw.githubusercontent.com/grambank/grambank/v1.0.3/cldf/parameters.csv",
+      "bytes": 947121,
+      "sha256": "ff5a675e6e2417b6e1746230b6649429be688f4e16df0da99bbabe4eff52dc80"
+    },
+    "grambank-values.csv": {
+      "file": "grambank-values.csv",
+      "url": "https://raw.githubusercontent.com/grambank/grambank/v1.0.3/cldf/values.csv",
+      "bytes": 51545673,
+      "sha256": "b5ad64804fb092496c4447938a1a5143f502c95e0799833db97b064c13d22363"
+    },
+    "kana-alalc.pdf": {
+      "file": "kana-alalc.pdf",
+      "url": "https://www.loc.gov/catdir/cpso/romanization/japanese.pdf",
+      "bytes": 762712,
+      "sha256": "0a28f06ddbdd8353d691e6c650ebd986c1ae874119ca08c6ecc6a2d1502b5cd8"
+    },
+    "kana-kunrei-source.html": {
+      "file": "kana-kunrei-source.html",
+      "url": "https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/roma/",
+      "bytes": 11730,
+      "sha256": "963cd9cd7a88e30e15c6ae42dfe6921580e19c41a86693be77619c6b025ca774"
+    },
+    "kana-kunrei-table.html": {
+      "file": "kana-kunrei-table.html",
+      "url": "https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/roma/honbun.html",
+      "bytes": 10953,
+      "sha256": "c4c15bf0521dd8bd29b18e6eba0593a68e728c1745489bd28d88fc1ade09144b"
+    },
+    "ucd-license": {
+      "file": "ucd-license",
+      "url": "https://www.unicode.org/license.txt",
+      "bytes": 1995,
+      "sha256": "e7a93b009565cfce55919a381437ac4db883e9da2126fa28b91d12732bc53d96"
+    },
+    "ud-ar.html": {
+      "file": "ud-ar.html",
+      "url": "https://universaldependencies.org/ar/index.html",
+      "bytes": 13102,
+      "sha256": "90dc5b4bd95714959fb530d0d982f3aa8ca03a3ace495136fd963d36c72cf68e"
+    },
+    "ud-arb-LICENSE": {
+      "file": "ud-arb-LICENSE",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Arabic-PUD/r2.16/LICENSE.txt",
+      "bytes": 19556,
+      "sha256": "b278eb53fe50b8bb7fa0d90fb8536c35fdcaa80f9d63812cb51db539555d2a89"
+    },
+    "ud-arb-README": {
+      "file": "ud-arb-README",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Arabic-PUD/r2.16/README.md",
+      "bytes": 5787,
+      "sha256": "76d9d534220cccc05709aa508b93fa200dc10506c3ccfdd36b9efe4c8ef07316"
+    },
+    "ud-arb.conllu": {
+      "file": "ud-arb.conllu",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Arabic-PUD/r2.16/ar_pud-ud-test.conllu",
+      "bytes": 2339267,
+      "sha256": "a6d574a46815f6d6e7fa2e92944a2bbde0acaad5013010d92a99f1ef711ce17b"
+    },
+    "ud-cmn-LICENSE": {
+      "file": "ud-cmn-LICENSE",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Chinese-PUD/r2.16/LICENSE.txt",
+      "bytes": 19556,
+      "sha256": "b278eb53fe50b8bb7fa0d90fb8536c35fdcaa80f9d63812cb51db539555d2a89"
+    },
+    "ud-cmn-README": {
+      "file": "ud-cmn-README",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Chinese-PUD/r2.16/README.md",
+      "bytes": 5729,
+      "sha256": "15eee51bdc6adfa34c1c82b2e611a282cee8a8000154e776fc2bf5a212df014f"
+    },
+    "ud-cmn.conllu": {
+      "file": "ud-cmn.conllu",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Chinese-PUD/r2.16/zh_pud-ud-test.conllu",
+      "bytes": 2169911,
+      "sha256": "d3393dd44eb9ae71a6eaa626581c1f760db6148f0d2c6378c2200835e2ede37a"
+    },
+    "ud-de-LICENSE": {
+      "file": "ud-de-LICENSE",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_German-PUD/r2.16/LICENSE.txt",
+      "bytes": 19556,
+      "sha256": "b278eb53fe50b8bb7fa0d90fb8536c35fdcaa80f9d63812cb51db539555d2a89"
+    },
+    "ud-de-README": {
+      "file": "ud-de-README",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_German-PUD/r2.16/README.md",
+      "bytes": 5890,
+      "sha256": "b51c72eb0ad67808d40d9e157fd6203e19538e8ae2454c5ae78ca8ad78a48c15"
+    },
+    "ud-de.conllu": {
+      "file": "ud-de.conllu",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_German-PUD/r2.16/de_pud-ud-test.conllu",
+      "bytes": 1688013,
+      "sha256": "0a53a894ef8fb28b9f34598d546a5a495ff3db54f01d7198444c22bd3fbaf958"
+    },
+    "ud-en-LICENSE": {
+      "file": "ud-en-LICENSE",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_English-PUD/r2.16/LICENSE.txt",
+      "bytes": 19556,
+      "sha256": "b278eb53fe50b8bb7fa0d90fb8536c35fdcaa80f9d63812cb51db539555d2a89"
+    },
+    "ud-en-README": {
+      "file": "ud-en-README",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_English-PUD/r2.16/README.md",
+      "bytes": 6972,
+      "sha256": "e31ad2b7a48596e9cf6a7b26264b69c7ecab2b610c852c60313ee3833c454d31"
+    },
+    "ud-en.conllu": {
+      "file": "ud-en.conllu",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_English-PUD/r2.16/en_pud-ud-test.conllu",
+      "bytes": 1355907,
+      "sha256": "8c23ea47522ca67cca7d1783e536aaa11e01a4b28465b9c40b7d222bf64863d2"
+    },
+    "ud-es-LICENSE": {
+      "file": "ud-es-LICENSE",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Spanish-PUD/r2.16/LICENSE.txt",
+      "bytes": 19556,
+      "sha256": "b278eb53fe50b8bb7fa0d90fb8536c35fdcaa80f9d63812cb51db539555d2a89"
+    },
+    "ud-es-README": {
+      "file": "ud-es-README",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Spanish-PUD/r2.16/README.md",
+      "bytes": 6721,
+      "sha256": "2519fe2a3fd46914ddbf9e5c164c3f5e524b6fa619436c5c323f7c503130b58d"
+    },
+    "ud-es.conllu": {
+      "file": "ud-es.conllu",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Spanish-PUD/r2.16/es_pud-ud-test.conllu",
+      "bytes": 1698466,
+      "sha256": "4c143cbf4ea9debebc94659a1fcee516e0de2ceba342ac943df3582f333f56de"
+    },
+    "ud-fr-LICENSE": {
+      "file": "ud-fr-LICENSE",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_French-PUD/r2.16/LICENSE.txt",
+      "bytes": 19556,
+      "sha256": "b278eb53fe50b8bb7fa0d90fb8536c35fdcaa80f9d63812cb51db539555d2a89"
+    },
+    "ud-fr-README": {
+      "file": "ud-fr-README",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_French-PUD/r2.16/README.md",
+      "bytes": 6038,
+      "sha256": "aa947e8bc27b3c6c786b11fb79a77efb6bcf1dcec07123a82d2f8c41e8e0977c"
+    },
+    "ud-fr.conllu": {
+      "file": "ud-fr.conllu",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_French-PUD/r2.16/fr_pud-ud-test.conllu",
+      "bytes": 1786902,
+      "sha256": "d305b524a3f14c5f7e397ab0e2e3dca351acf5bb2f4233d721040cf4b28fc03c"
+    },
+    "ud-ja-LICENSE": {
+      "file": "ud-ja-LICENSE",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Japanese-PUD/r2.16/LICENSE.txt",
+      "bytes": 19556,
+      "sha256": "b278eb53fe50b8bb7fa0d90fb8536c35fdcaa80f9d63812cb51db539555d2a89"
+    },
+    "ud-ja-README": {
+      "file": "ud-ja-README",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Japanese-PUD/r2.16/README.md",
+      "bytes": 5810,
+      "sha256": "009f96ad582956671dc2d802920e0b51d0815ddff6e853707ab891493d9c193a"
+    },
+    "ud-ja-tokenization.html": {
+      "file": "ud-ja-tokenization.html",
+      "url": "https://universaldependencies.org/ja/index.html",
+      "bytes": 10343,
+      "sha256": "c89236482e05c789580e6176475bc4c4116575ff98f3f94c25f4b7ab8a484738"
+    },
+    "ud-ja.conllu": {
+      "file": "ud-ja.conllu",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Japanese-PUD/r2.16/ja_pud-ud-test.conllu",
+      "bytes": 6965290,
+      "sha256": "a764cab064e087b7cbb4072a8fcf29a12a8dfc131a85858af67ef62078f3d5c4"
+    },
+    "ud-ru-LICENSE": {
+      "file": "ud-ru-LICENSE",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Russian-PUD/r2.16/LICENSE.txt",
+      "bytes": 19556,
+      "sha256": "b278eb53fe50b8bb7fa0d90fb8536c35fdcaa80f9d63812cb51db539555d2a89"
+    },
+    "ud-ru-README": {
+      "file": "ud-ru-README",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Russian-PUD/r2.16/README.md",
+      "bytes": 5383,
+      "sha256": "79a069abbbfd50f03f2363f1ebd5c857b0d65f446500148550474dfe5f82fdc4"
+    },
+    "ud-ru.conllu": {
+      "file": "ud-ru.conllu",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Russian-PUD/r2.16/ru_pud-ud-test.conllu",
+      "bytes": 1868376,
+      "sha256": "a37e076d24f0c3cfd5d48a11bbfec36026da5dc46180b7a12dc991dc372de1ea"
+    },
+    "ud-zh.html": {
+      "file": "ud-zh.html",
+      "url": "https://universaldependencies.org/zh/index.html",
+      "bytes": 17775,
+      "sha256": "66870a496d3bbd96414886cd29e36ad420c2537f5fc646f482628edee7247f5e"
+    },
+    "unicode-africa.html": {
+      "file": "unicode-africa.html",
+      "url": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-19/",
+      "bytes": 293174,
+      "sha256": "8e026f93b721f4b121e8920ef65063ea60b17fe3194df4dda11e91e2857cc95a"
+    },
+    "unicode-eastasia.html": {
+      "file": "unicode-eastasia.html",
+      "url": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-18/",
+      "bytes": 502924,
+      "sha256": "3ec1255cbe4f6096937732cbd6caca31e82a4c5b405d39bbd5b187f7216477b4"
+    },
+    "unicode-europe.html": {
+      "file": "unicode-europe.html",
+      "url": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-7/",
+      "bytes": 391687,
+      "sha256": "2dccbc490f99ccfb686ff955e36e53f5a8c58d5aa94dd9d9f289251ce0394fcf"
+    },
+    "unicode-historical.html": {
+      "file": "unicode-historical.html",
+      "url": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-10/",
+      "bytes": 287069,
+      "sha256": "38aac5161711ac456f02f53a2dceb556908a535987c5000667b9517e2f2c9237"
+    },
+    "unicode-middleeast.html": {
+      "file": "unicode-middleeast.html",
+      "url": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-9/",
+      "bytes": 627101,
+      "sha256": "51d55d9a87344155ff15a40e4fcf1dfb46e3dc2fe8ac94fc4010678fc3561cfe"
+    },
+    "unicode-pinyin.pdf": {
+      "file": "unicode-pinyin.pdf",
+      "url": "https://www.loc.gov/catdir/cpso/romanization/chinese.pdf",
+      "bytes": 437953,
+      "sha256": "cd76a269efdb9391964e297624740a79097ab4fcac00bdb3ed36fe579efd33cc"
+    },
+    "unicode-southasia.html": {
+      "file": "unicode-southasia.html",
+      "url": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-12/",
+      "bytes": 2248908,
+      "sha256": "aeed3d7435462d40fd10bd51a09a1bae816bc050e7180053f877837d60b92dc5"
+    },
+    "unicode-southeastasia.html": {
+      "file": "unicode-southeastasia.html",
+      "url": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-16/",
+      "bytes": 921430,
+      "sha256": "963008ded412a0e898fb706fbd4eac2a8899528754270b4b2fb509b0d43f5d84"
+    },
+    "wikt-father-revision.json": {
+      "file": "wikt-father-revision.json",
+      "url": "https://en.wiktionary.org/w/api.php?action=parse&oldid=95967437&prop=wikitext%7Crevid&format=json&formatversion=2",
+      "bytes": 15064,
+      "sha256": "48239ff09308d32149aeaab391c7e97c850a17c0954ae0f74544cc3512c64d14"
+    },
+    "wikt-gift-de-revision.json": {
+      "file": "wikt-gift-de-revision.json",
+      "url": "https://en.wiktionary.org/w/api.php?action=parse&oldid=92174391&prop=wikitext%7Crevid&format=json&formatversion=2",
+      "bytes": 3889,
+      "sha256": "ec941a51e30e8d136a93a470c073a503b8dec6932abbc73e873cfc1795c81af0"
+    },
+    "wikt-gift-en-revision.json": {
+      "file": "wikt-gift-en-revision.json",
+      "url": "https://en.wiktionary.org/w/api.php?action=parse&oldid=95748503&prop=wikitext%7Crevid&format=json&formatversion=2",
+      "bytes": 34231,
+      "sha256": "41ee703dc05f7f1cae6232f0db9fc0fb4d1fc7c2037498e160e313877fbc6376"
+    },
+    "wikt-much-revision.json": {
+      "file": "wikt-much-revision.json",
+      "url": "https://en.wiktionary.org/w/api.php?action=parse&oldid=95941326&prop=wikitext%7Crevid&format=json&formatversion=2",
+      "bytes": 20679,
+      "sha256": "ba0b6217d843613d4f5ed9b2fe10fce8fece9939c1a18c764e66061cdeb996ae"
+    },
+    "wikt-mucho-revision.json": {
+      "file": "wikt-mucho-revision.json",
+      "url": "https://en.wiktionary.org/w/api.php?action=parse&oldid=95805246&prop=wikitext%7Crevid&format=json&formatversion=2",
+      "bytes": 5233,
+      "sha256": "008d742d7d36e5a489d5a6cac0ac969c8ee68d18c06862e0405a14edd4390d68"
+    },
+    "wikt-pater-revision.json": {
+      "file": "wikt-pater-revision.json",
+      "url": "https://en.wiktionary.org/w/api.php?action=parse&oldid=95870148&prop=wikitext%7Crevid&format=json&formatversion=2",
+      "bytes": 6683,
+      "sha256": "35ba692ad9d51eca354b68efb5793402a5f296d926fe5aec9e637e06c47a4a70"
+    },
+    "wikt-port-revision.json": {
+      "file": "wikt-port-revision.json",
+      "url": "https://en.wiktionary.org/w/api.php?action=parse&oldid=96212367&prop=wikitext%7Crevid&format=json&formatversion=2",
+      "bytes": 43769,
+      "sha256": "cf22af23c37517e2d97f3681ced7593ddc8eed2b30e5926468e3eadd7c827308"
+    },
+    "wikt-portable-revision.json": {
+      "file": "wikt-portable-revision.json",
+      "url": "https://en.wiktionary.org/w/api.php?action=parse&oldid=94567380&prop=wikitext%7Crevid&format=json&formatversion=2",
+      "bytes": 12433,
+      "sha256": "2fa17f54f8b442d9994ab1079d91bc157d7bc911defb3b5df994628e05879f12"
+    },
+    "wikt-science-ja-revision.json": {
+      "file": "wikt-science-ja-revision.json",
+      "url": "https://en.wiktionary.org/w/api.php?action=parse&oldid=92135053&prop=wikitext%7Crevid&format=json&formatversion=2",
+      "bytes": 5555,
+      "sha256": "ca66fc4baa77c880fd531ebf2d5f326202f2af32d0a54cab8b3f4092ea79456e"
+    },
+    "wikt-science-zh-revision.json": {
+      "file": "wikt-science-zh-revision.json",
+      "url": "https://en.wiktionary.org/w/api.php?action=parse&oldid=95948240&prop=wikitext%7Crevid&format=json&formatversion=2",
+      "bytes": 2900,
+      "sha256": "a1132b7f603899eca98dd8d640dddaf4ec519b8bdfd11e93f13a8b2c9d7f6f6b"
+    },
+    "wikt-transport-revision.json": {
+      "file": "wikt-transport-revision.json",
+      "url": "https://en.wiktionary.org/w/api.php?action=parse&oldid=95915604&prop=wikitext%7Crevid&format=json&formatversion=2",
+      "bytes": 24513,
+      "sha256": "dae866b9961088b40d8fdfec07ec5d6454afa76f296fb96102f7cbad0d5c7d93"
+    },
+    "wikt-vater-revision.json": {
+      "file": "wikt-vater-revision.json",
+      "url": "https://en.wiktionary.org/w/api.php?action=parse&oldid=96017528&prop=wikitext%7Crevid&format=json&formatversion=2",
+      "bytes": 2990,
+      "sha256": "9c51c18631d05a1d17666dd8ddfba5e48b2d1049589487f32056878d5e23641d"
+    }
+  }
+}
